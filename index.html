@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio - Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- En-tête -->
+  <header>
+    <h1>Edouwardo BODJRENOU</h1>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="skills.html">Compétences</a>
+      <a href="projects.html">Projets</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Section Accueil -->
+  <section class="hero">
+    <div>
+      <h2>Bienvenue sur mon portfolio</h2>
+      <p>Je m’appelle <span>Edouwardo BODJRENOU</span>, découvrez mon parcours et mes projets.</p>
+      <button>Voir mes projets</button>
+      <button onclick="changerFond()">Changer le fond</button>
+    </div>
+    <div>
+      <img src="IMG-20250901-WA0052.jpg" alt="Développeur devant un écran">
+    </div>
+  </section>
+   <script>
+    // Changer couleur de fond
+    function changerFond() {
+      document.body.style.backgroundColor = 
+        document.body.style.backgroundColor === "lightgray" ? "white" : "lightgray";
+    }
+
+    // Compteur de visites
+    if (localStorage.visites) {
+      localStorage.visites = Number(localStorage.visites) + 1;
+    } else {
+      localStorage.visites = 1;
+    }
+    document.write("<p>Nombre de visites : " + localStorage.visites + "</p>");
+  </script>
+</body>
+</html>
